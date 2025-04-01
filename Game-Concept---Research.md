@@ -14,11 +14,21 @@ There are a few games I've taken inspiration from for both the story and gamepla
 
 Slender inspired the stalker aspect of the game I want to create. In This game, Slender man stalks the player through the woods whilst they hunt for 8 pages, progressively getting more vicious the more items the player picks up. Whilst in Slender the player can be killed at any point during the game, I want my players to be stalked and followed, an uncanny and terrifying feeling of being watched creating the horror aspect rather than relying on jump scares. I believe this is effective as it allows for the player's imagination to create the horror rather than falling back on something quite commonly used. 
 
+![image](https://github.com/user-attachments/assets/0ab2a5f0-4bdf-4f51-b752-5bd175456fa0)
+
+
 I found a tutorial on how to create this system on YouTube from User1 Productions - 'How To Make A Slenderman Clone In Unity'. I believe this will greatly help me as I've never created a 3D stalker game before. 
 
 ## Bloodborne
 The grotesque story that surrounds Bloodborne inspired me heavily for the cultist aspect of the game, along with having the player collect blood vials throughout the game space. Bloodborne focuses on eldritch horror and outer forces that are at play, with a huge focus on blood and how blood in effected by these outer beings. By trying to create a 'False God' in the game, the citizens of Yharnam are endangered through a form of blood poisoning. 
 This cultist following, along with the heavy implication of blood being a driving force behind the evil lurking in the town is a huge inspiration for me going forwards with my game. 
 
+![image](https://github.com/user-attachments/assets/ef7a40c8-942c-4401-a9fe-c6715d3a53c7)
+
+
 ## Squirrel Stapler/LSD Dream Emulator
 For the art style of my game, I'm looking at Squirrel Stapler. A low poly, more rugged appearance allows for a somewhat more horrific take on first person games. Going as far back as 1998 to LSD Dream Emulator, games with a low poly art style run a more uncanny and strange feeling to those with a more realistic style. These games carry a level of abstractness throughout their game spaces, things that feel both real and fake at the same time. This juxtaposition, along with the 'happy' neighbourhood theme being juxtaposed creates a unique and interesting environment for players to explore. 
+
+![image](https://github.com/user-attachments/assets/9cc2d34c-74e2-4767-9319-0314ac439e26)
+
+![image](https://github.com/user-attachments/assets/421f28a9-4927-4e7e-b2cb-ef991f1970ca)
