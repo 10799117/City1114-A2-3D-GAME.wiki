@@ -11,6 +11,7 @@
 * Shop
 * Homes x 5
 * Deer
+* Blood Vials x 5
 
 ## UI
 * Pause Menu
