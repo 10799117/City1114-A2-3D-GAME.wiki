@@ -4,12 +4,6 @@
 
 * Sky 
 * Flooring
-* Trees
-* Buildings
-* Taller buildings to put in the distance
-* Gas Station
-* Shop
-* Homes x 5
 * Deer
 * Blood Vials x 5
 
