@@ -6,12 +6,15 @@
 * Flooring
 * Deer
 * Blood Vials x 5
+* Containers (Greyboxing)
 
 ## UI
-* Pause Menu
 * Exit Button
-* Restart Button
 * Main Menu Button
 * Play Button
 * Settings Button
 * Exit Button
+* Retry Button
+* Quote
+* 'You Died' Text
+
