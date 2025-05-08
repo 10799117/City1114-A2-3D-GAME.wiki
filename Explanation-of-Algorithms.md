@@ -130,6 +130,8 @@ The Flashlight consists of a Spotlight attached to the player character, with a 
 
 
 ## Item Counter/Game Logic
+I added an Item counter for when the player picks up the different Blood Vials and shows a tally of what they've collected and how many they have left to find. This goes hand in hand with the Game Logic script which allows for the counter to call to the function in order to keep a tally and collect the item in the first place. I had some problems with this, getting the game logic and item counter to function without producing a null state was confusing but an easy fix when I realise what I had done wrong.
+
 
 ### Item Counter
 
