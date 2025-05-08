@@ -191,8 +191,10 @@ public class CollectItem : MonoBehaviour
         if (inReach && Input.GetButtonDown("Pickup"))
 
         {
+
+
             // Add to counter total
-            gameLogic.GetComponent<GameLogic>().bloodvialCount += 1;
+            gameLogic.GetComponent<GameLogic>().BloodvialIncrease();
             // Remove Text from scene
             collectText.SetActive(false);
             // Remove Asset from scene
@@ -201,7 +203,6 @@ public class CollectItem : MonoBehaviour
         }
     }
 }
-
 
 ### Game Logic
 
@@ -218,6 +219,21 @@ public class GameLogic : MonoBehaviour
 
     public int bloodvialCount;
 
+    public GameObject Endscreen;
+
+    public void BloodvialIncrease()
+    {
+        // Add to counter total
+        bloodvialCount += 1;
+
+        // Sets Enscreen as active when the last vial is picked up
+        if (bloodvialCount == 5)
+        {
+            Endscreen.SetActive(true);
+            // Pauses the game
+            Time.timeScale = 0f;
+        }
+    }
 
     void Start()
     {
@@ -368,4 +384,27 @@ public class MainMenu : MonoBehaviour
 
 
 ## Death Screen UI
+
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+public class EndScript : MonoBehaviour
+{
+    // Restarts the level
+    public void Restart()
+    {
+        SceneManager.LoadSceneAsync("BaseLevel");
+        Time.timeScale = 1f;
+    }
+    
+    // Sends the player to the Main Menu
+    public void Mainmenu()
+    {
+        SceneManager.LoadSceneAsync("Main Menu");
+        Time.timeScale = 1f;
+    }
+
+}
 
