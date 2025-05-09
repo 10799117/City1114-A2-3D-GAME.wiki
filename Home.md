@@ -10,6 +10,6 @@ The game I've decided to make is a slender-like stalker game, where the player m
 By the end of my project I intend to have
 
 * A functional player character
-* A A functional stalker character that follows the player
+* A functional stalker character that follows the player
 * an object system/ability to pick things up + counter
 * Game space 
