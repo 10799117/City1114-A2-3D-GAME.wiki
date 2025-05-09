@@ -391,7 +391,7 @@ public class MainMenu : MonoBehaviour
 
 
 ## Death Screen UI
-The death screen UI ties into my game logic script, as this calls from that script to open the UI for the endgame screen, which displays a quote i picked out and 
+The death screen UI ties into my game logic script, which when all 5 blood vials are picked up displays the Death screen UI, a quote I picked out as well as a retry and main menu button. These different buttons work with both the pause and main menu to create a well organised UI for the player to interact with.
 
 
 using System.Collections;
@@ -418,6 +418,8 @@ public class EndScript : MonoBehaviour
 }
 
 ## Pause Menu
+
+To create my pause menu script I had help from one of my peers to create it, discussion when programming can lead to insightful and interesting conversations and are excellent learning opportunities especially when you don't understand how to program the specific thing you want to do. This code allows the pause menu to open, as well as giving the player the options to resume the game, quit the game and return to the main menu whilst pausing the game in the background. 
 
 using System.Collections;
 using System.Collections.Generic;
