@@ -256,7 +256,7 @@ public class GameLogic : MonoBehaviour
 }
 
 ## Enemy AI
-The enemy AI is the most comprehensive part of my game, being the instructions, teleportation and randomisation of where ethe AI would go to to in game relating to the player position. Its important that in unity I could go in and adjust settings for the movement speed, teleportation and rotation, so these are all public. The code ensures the AI starts in the same position at when the game is loaded as well as identifying that if the player is out of range it will teleport back to where it started. The script controls the rotation of the deer asset in relation to the player so  its always looking directly at them, something I intended on being the case in my original plan. I didn't encounter many problems with the actual script itself aside from making some minor adjustments to it based on inclusion of audio (something due to time constraints I decided against).
+The enemy AI is the most comprehensive part of my game, being the instructions, teleportation and randomisation of where ethe AI would go to to in game relating to the player position. Its important that in unity I could go in and adjust settings for the movement speed, teleportation and rotation, so these are all public. The code ensures the AI starts in the same position at when the game is loaded as well as identifying that if the player is out of range it will teleport back to where it started. The script controls the rotation of the deer asset in relation to the player so  its always looking directly at them, something I intended on being the case in my original plan. I didn't encounter many problems with the actual script itself aside from making some minor adjustments to it based on inclusion of audio (something due to time constraints I decided against). I further adujsted the settings for the AI's mechanics in the unity engine as I didn't really like how it felt, in some cases it felt really clunky and mistimed so I played around with a few different numbers before settling on the ones I did.
 
 
 using UnityEngine;
@@ -366,6 +366,8 @@ public class EnemyAi : MonoBehaviour
 
 ## Main Menu UI
 
+I pulled my main menu script from a previous project I did, main menus are really simple to put together in terms of code, its more or less just managing scenes and putting it together in the engine than programming it to work; for my main menu I just wanted it to be able to open the main level and close the game.
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -389,6 +391,8 @@ public class MainMenu : MonoBehaviour
 
 
 ## Death Screen UI
+The death screen UI ties into my game logic script, as this calls from that script to open the UI for the endgame screen, which displays a quote i picked out and 
+
 
 using System.Collections;
 using System.Collections.Generic;
