@@ -12,4 +12,4 @@ By the end of my project I intend to have
 * A functional player character
 * A functional stalker character that follows the player
 * an object system/ability to pick things up + counter
-* Game space 
+* Game space Grey boxed
