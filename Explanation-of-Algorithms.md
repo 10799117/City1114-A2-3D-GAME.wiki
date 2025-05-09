@@ -1,5 +1,6 @@
 # Explanation Of Algorithms
 
+I found an excellent tutorial on YouTube for creating a Slender-like game from user1 productions, from which I followed a guide to create some of the more comprehensive code like the enemy AI and Flashlight mechanics.  I found this really helpful as this is the first time I'm making a 3D game in unity as well as the first time I'm making a horror based game as well. This was an invaluable asset when creating my project. I had help from peers whenever I did get stuck and my UI code is pulled from a previous project + further built upon in this project.
 
 ## Player Movement 
 
@@ -130,7 +131,7 @@ The Flashlight consists of a Spotlight attached to the player character, with a 
 
 
 ## Item Counter/Game Logic
-I added an Item counter for when the player picks up the different Blood Vials and shows a tally of what they've collected and how many they have left to find. This goes hand in hand with the Game Logic script which allows for the counter to call to the function in order to keep a tally and collect the item in the first place. I had some problems with this, getting the game logic and item counter to function without producing a null state was confusing but an easy fix when I realise what I had done wrong.
+I added an Item counter for when the player picks up the different Blood Vials and shows a tally of what they've collected and how many they have left to find. This goes hand in hand with the Game Logic script which allows for the counter to call to the function in order to keep a tally and collect the item in the first place. I had some problems with this, getting the game logic and item counter to function without producing a null state was confusing but an easy fix when I realise what I had done wrong. I did a lot of trial and error with this code and ended up adjusting it to accommodate for a death screen, simply moving a few lines of code from the item counter to the game logic so the console can identify when the counter has reached 5 and show the death screen. I also had a problem with getting my mouse to show at the end, so I added show cursor to fix this in game logic.
 
 
 ### Item Counter
