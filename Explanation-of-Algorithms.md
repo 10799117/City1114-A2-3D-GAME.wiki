@@ -256,6 +256,8 @@ public class GameLogic : MonoBehaviour
 }
 
 ## Enemy AI
+The enemy AI is the most comprehensive part of my game, being the instructions, teleportation and randomisation of where ethe AI would go to to in game relating to the player position. Its important that in unity I could go in and adjust settings for the movement speed, teleportation and rotation, so these are all public. The code ensures the AI starts in the same position at when the game is loaded as well as identifying that if the player is out of range it will teleport back to where it started. The script controls the rotation of the deer asset in relation to the player so  its always looking directly at them, something I intended on being the case in my original plan. I didn't encounter many problems with the actual script itself aside from making some minor adjustments to it based on inclusion of audio (something due to time constraints I decided against).
+
 
 using UnityEngine;
 
