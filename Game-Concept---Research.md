@@ -32,3 +32,9 @@ For the art style of my game, I'm looking at Squirrel Stapler. A low poly, more 
 ![image](https://github.com/user-attachments/assets/9cc2d34c-74e2-4767-9319-0314ac439e26)
 
 ![image](https://github.com/user-attachments/assets/421f28a9-4927-4e7e-b2cb-ef991f1970ca)
+
+# Market Research 
+
+Basing off the games I've chosen to take inspiration from, people usually favour uncanny and unnatural settings. These games don't rely on jump scares to create the horror atmosphere, rather focusing on intentional placement of enemies and obstacles instead. This plays off the fear of the unknown, being uncertain of what's going to happen rather than just scaring people off the bat, examples like Five Nights At Freddy's (2014) and Outlast (2013).
+
+The age rating for my game is PG-13, A good balance for the game with a potential for mature themes regarding the horror aspect, however there isn't any blood or gore that would warrant a 16 rating.
