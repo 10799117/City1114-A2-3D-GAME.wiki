@@ -5,4 +5,31 @@ I went with the name 'Hart of The Town' as Hart is another word for deer, which 
 
 # Mechanics
 
-The main mechanic that I will be focusing on creating is the stalking mechanic, where the deer follows the player as they move around the gamespace. I will also be c=focusing on creating an item pickup system that goes hand in hand with this. 
+The main mechanic that I will be focusing on creating is the stalking mechanic, where the deer follows the player as they move around the gamespace, with the player navigating using a flashlight. I will also be focusing on creating an item pickup system that goes hand in hand with this, as well as a death screen, pause menu and main menu.
+
+# Flowcharts and Pseudocode
+
+
+## Player Movement
+
+### Flowchart
+
+
+
+
+## Flashlight
+
+
+## Enemy AI
+
+
+## Item Counter
+
+
+## Main Menu
+
+
+## Pause Menu
+
+
+## Death Screen
