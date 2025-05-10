@@ -1,4 +1,4 @@
-# references
+# References
 
 - 1001Fonts, Merchant Copy Font Family. Found at: https://www.1001fonts.com/merchant-copy-font.html. Accessed Apr 2025.
 - Bloodborne (2015). Found at: https://www.playstation.com/en-us/games/bloodborne/. Accessed Apr 2025.
