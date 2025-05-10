@@ -14,22 +14,53 @@ The main mechanic that I will be focusing on creating is the stalking mechanic, 
 
 ### Flowchart
 
+![PlayerMovementFlowchart drawio](https://github.com/user-attachments/assets/435c177e-5276-46d6-af7e-1422665658f5)
 
 
 
 ## Flashlight
 
+### Flowchart
+
+
+![Flashlight drawio](https://github.com/user-attachments/assets/64938319-c223-48fd-9943-399ff9fcebfb)
+
+
 
 ## Enemy AI
+
+### Flowchart
+
+![EnemyAI drawio](https://github.com/user-attachments/assets/3c1795a9-1fe3-478c-99d7-2bf46ea1d0eb)
+
 
 
 ## Item Counter
 
+### Flowchart
+
+![ItemCounter drawio](https://github.com/user-attachments/assets/03052715-23c1-41c5-8e81-97b565c57c08)
+
 
 ## Main Menu
+
+### Flowchart
+
+![MainMenu drawio](https://github.com/user-attachments/assets/29acbc3b-b06b-45c6-a995-75d469d12821)
+
 
 
 ## Pause Menu
 
+### Flowchart
+
+![MainMenu drawio (1)](https://github.com/user-attachments/assets/14195a74-1c35-4525-81c3-44cd02d592fb)
+
+
 
 ## Death Screen
+
+### Flowchart
+![Deathscreen drawio](https://github.com/user-attachments/assets/65e820ab-0dd1-4555-8da4-623fc3a1594d)
+
+
