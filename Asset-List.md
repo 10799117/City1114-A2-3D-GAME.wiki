@@ -18,3 +18,11 @@
 * Quote
 * 'You Died' Text
 
+## Code
+* Player Movement
+* Enemy AI
+* Item Collection
+* Main Menu
+* Pause Menu
+*  Death Screen
+
