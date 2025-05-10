@@ -16,6 +16,8 @@ The main mechanic that I will be focusing on creating is the stalking mechanic, 
 
 ![PlayerMovementFlowchart drawio](https://github.com/user-attachments/assets/435c177e-5276-46d6-af7e-1422665658f5)
 
+### Pseudocode
+
 
 
 ## Flashlight
