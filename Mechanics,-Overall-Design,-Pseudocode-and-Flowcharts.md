@@ -24,9 +24,6 @@ My flowcharts are made using Draw.io and I've used google docs to put together m
 
 ![PlayerMovementFlowchart drawio](https://github.com/user-attachments/assets/435c177e-5276-46d6-af7e-1422665658f5)
 
-### Pseudocode
-
-
 
 ## Flashlight
 
@@ -35,6 +32,19 @@ My flowcharts are made using Draw.io and I've used google docs to put together m
 
 ![Flashlight drawio](https://github.com/user-attachments/assets/64938319-c223-48fd-9943-399ff9fcebfb)
 
+### Pseudocode
+
+Function Update()
+    If flashlight is off and player presses flashlight button
+        Turn flashlight ON
+        Set flashlight state to "on"
+        Set flashlight state to "off" as false
+    
+    Else if flashlight is on and player presses flashlight button
+        Turn flashlight OFF
+        Set flashlight state to "off"
+        Set flashlight state to "on" as false
+End Function
 
 
 ## Enemy AI
@@ -43,6 +53,57 @@ My flowcharts are made using Draw.io and I've used google docs to put together m
 
 ![EnemyAI drawio](https://github.com/user-attachments/assets/3c1795a9-1fe3-478c-99d7-2bf46ea1d0eb)
 
+### Pseudocode
+
+Function Start():
+    Set baseTeleportSpot to AI's starting position
+    Set teleportTimer to teleportCooldown
+End Function
+
+Function Update():
+    If player is not available:
+        Exit the function (No action)
+
+    Decrease teleportTimer by delta time (time passed since last frame)
+
+    If teleportTimer reaches zero:
+        If returningToBase is true:
+            Teleport AI to baseTeleportSpot
+            Reset teleportTimer to returnCooldown
+            Set returningToBase to false
+        Else:
+            Decide if AI should teleport near the player or return to base
+            Reset teleportTimer to teleportCooldown
+
+    Rotate AI towards the player
+End Function
+
+Function DecideTeleportAction():
+    Generate a random value
+
+    If random value is less than or equal to chaseProbability:
+        Teleport AI near the player
+    Else:
+        Teleport AI back to the base position
+End Function
+
+Function TeleportNearPlayer():
+    Generate a random position near the player within teleportDistance
+    Ensure the Y-position remains the same
+    Set AI's position to the new random position
+End Function
+
+Function TeleportToBaseSpot():
+    Set AI's position to baseTeleportSpot
+    Set returningToBase to true
+End Function
+
+Function RotateTowardsPlayer():
+    Calculate the direction from AI to the player (ignore Y-axis)
+    If the direction is not zero:
+        Calculate target rotation towards the player
+        Smoothly rotate AI towards the player with interpolation
+End Function
 
 
 ## Item Counter
@@ -50,6 +111,24 @@ My flowcharts are made using Draw.io and I've used google docs to put together m
 ### Flowchart
 
 ![ItemCounter drawio](https://github.com/user-attachments/assets/03052715-23c1-41c5-8e81-97b565c57c08)
+
+### Pseudocode
+
+Function Start():
+    Hide collectText from the screen (initially not visible)
+    Set inReach to false (no asset is in reach)
+    Find the GameLogic object in the scene
+    Set Bloodvial to the current object (the blood vial)
+
+Function OnTriggerEnter(other):
+    If the object that collided has tag "Reach":
+        Set inReach to true (asset is in reach)
+        Show collectText (display collection prompt)
+
+Function OnTriggerExit(other):
+    If the object that exited the trigger is the collectText:
+        Set inReach to false (asset is no longer in reach)
+        Hide collectText (remove collection prompt)
 
 
 ## Main Menu
@@ -66,11 +145,37 @@ My flowcharts are made using Draw.io and I've used google docs to put together m
 
 ![MainMenu drawio (1)](https://github.com/user-attachments/assets/14195a74-1c35-4525-81c3-44cd02d592fb)
 
+### Pseudocode
+
+Class MainMenu:
+
+    Function PlayGame():
+        Load the "BaseLevel" scene asynchronously
+
+    Function QuitGame():
+        Quit the application
 
 
 ## Death Screen
 
 ### Flowchart
 ![Deathscreen drawio](https://github.com/user-attachments/assets/65e820ab-0dd1-4555-8da4-623fc3a1594d)
+
+### Pseudocode
+
+
+Class EndScript:
+
+    Function Restart():
+        Load the "BaseLevel" scene asynchronously
+        Set the game time to normal (time scale = 1)
+
+    Function MainMenu():
+        Load the "Main Menu" scene asynchronously
+        Set the game time to normal (time scale = 1)
+
+
+
+
 
 
