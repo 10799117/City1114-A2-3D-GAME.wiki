@@ -53,58 +53,6 @@ End Function
 
 ![EnemyAI drawio](https://github.com/user-attachments/assets/3c1795a9-1fe3-478c-99d7-2bf46ea1d0eb)
 
-### Pseudocode
-
-Function Start():
-    Set baseTeleportSpot to AI's starting position
-    Set teleportTimer to teleportCooldown
-End Function
-
-Function Update():
-    If player is not available:
-        Exit the function (No action)
-
-    Decrease teleportTimer by delta time (time passed since last frame)
-
-    If teleportTimer reaches zero:
-        If returningToBase is true:
-            Teleport AI to baseTeleportSpot
-            Reset teleportTimer to returnCooldown
-            Set returningToBase to false
-        Else:
-            Decide if AI should teleport near the player or return to base
-            Reset teleportTimer to teleportCooldown
-
-    Rotate AI towards the player
-End Function
-
-Function DecideTeleportAction():
-    Generate a random value
-
-    If random value is less than or equal to chaseProbability:
-        Teleport AI near the player
-    Else:
-        Teleport AI back to the base position
-End Function
-
-Function TeleportNearPlayer():
-    Generate a random position near the player within teleportDistance
-    Ensure the Y-position remains the same
-    Set AI's position to the new random position
-End Function
-
-Function TeleportToBaseSpot():
-    Set AI's position to baseTeleportSpot
-    Set returningToBase to true
-End Function
-
-Function RotateTowardsPlayer():
-    Calculate the direction from AI to the player (ignore Y-axis)
-    If the direction is not zero:
-        Calculate target rotation towards the player
-        Smoothly rotate AI towards the player with interpolation
-End Function
-
 
 ## Item Counter
 
@@ -137,6 +85,15 @@ Function OnTriggerExit(other):
 
 ![MainMenu drawio](https://github.com/user-attachments/assets/29acbc3b-b06b-45c6-a995-75d469d12821)
 
+### Pseudocode
+
+Class MainMenu:
+
+    Function PlayGame():
+        Load the "BaseLevel" scene 
+
+    Function QuitGame():
+        Quit the application
 
 
 ## Pause Menu
@@ -147,13 +104,28 @@ Function OnTriggerExit(other):
 
 ### Pseudocode
 
-Class MainMenu:
+Function PauseGame():
+        Show the pause menu (Set pause menu to visible)
+        Stop game time (Set time scale to 0)
+        Set isPaused to true (Game is paused)
+        Show the cursor (Cursor is visible)
+        Unlock the cursor (Set cursor lock state to None)
 
-    Function PlayGame():
-        Load the "BaseLevel" scene asynchronously
+    Function ResumeGame():
+        Hide the pause menu (Set pause menu to invisible)
+        Resume game time (Set time scale to 1)
+        Set isPaused to false (Game is resumed)
+        Hide the cursor (Cursor is not visible)
+        Lock the cursor (Set cursor lock state to Locked)
+
+    Function MainMenu():
+        Resume game time (Set time scale to 1)
+        Load the main menu scene
 
     Function QuitGame():
         Quit the application
+        Log a message: "The application has quit"
+
 
 
 ## Death Screen
@@ -167,11 +139,11 @@ Class MainMenu:
 Class EndScript:
 
     Function Restart():
-        Load the "BaseLevel" scene asynchronously
+        Load the "BaseLevel" scene 
         Set the game time to normal (time scale = 1)
 
     Function MainMenu():
-        Load the "Main Menu" scene asynchronously
+        Load the "Main Menu" scene 
         Set the game time to normal (time scale = 1)
 
 
